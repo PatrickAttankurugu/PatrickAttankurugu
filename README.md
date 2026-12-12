@@ -18,15 +18,13 @@ I build LLM systems, agents and RAG pipelines that run in production, with finte
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=PatrickAttankurugu&show_icons=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage,discussions_started&hide_border=true&bg_color=0a0b0d&title_color=5eead4&icon_color=10b981&text_color=e5e7eb&rank_icon=percentile"/>
-<img height="165" src="https://streak-stats.demolab.com/?user=PatrickAttankurugu&hide_border=true&background=0a0b0d&ring=10b981&fire=5eead4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=5eead4&sideLabels=e5e7eb&dates=9ca3af&stroke=115e59"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PatrickAttankurugu&show_icons=true&show=reviews,prs_merged,prs_merged_percentage&hide=stars&hide_border=true&bg_color=0a0b0d&title_color=5eead4&icon_color=10b981&text_color=e5e7eb&rank_icon=percentile&custom_title=Commits%2C%20PRs%2C%20reviews%20and%20issues"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=PatrickAttankurugu&hide_border=true&background=0a0b0d&ring=10b981&fire=5eead4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=5eead4&sideLabels=e5e7eb&dates=9ca3af&stroke=115e59"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PatrickAttankurugu&theme=github_dark"/>
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PatrickAttankurugu&theme=github_dark"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickAttankurugu&layout=compact&langs_count=8&hide_border=true&bg_color=0a0b0d&title_color=5eead4&text_color=e5e7eb"/>
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=PatrickAttankurugu&theme=github_dark&utcOffset=0"/>
-
-<img src="https://raw.githubusercontent.com/PatrickAttankurugu/PatrickAttankurugu/output/github-contribution-grid-snake-dark.svg"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickAttankurugu&layout=compact&langs_count=6&hide=css,html,dockerfile,jupyter%20notebook&hide_border=true&bg_color=0a0b0d&title_color=5eead4&text_color=e5e7eb&card_width=400"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=PatrickAttankurugu&theme=github_dark&utcOffset=0"/>
 
 </div>
 
