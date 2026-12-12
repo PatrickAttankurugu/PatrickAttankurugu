@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="467" height="245" viewBox="0 0 467 245" role="img" aria-label="GitHub contributions including private work">
   <rect width="467" height="245" rx="4.5" fill="#0a0b0d"/>
   <text x="25" y="35" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#5eead4">Contributions, private work included</text>
-  <text x="25" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">8,644</text>
+  <text x="25" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">8,645</text>
   <text x="25" y="122" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#e5e7eb">contributions since 2019</text>
   <text x="25" y="146" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#10b981">94% in private repositories</text>
   <line x1="190" y1="62" x2="190" y2="215" stroke="#115e59" stroke-width="1"/>
   <text x="208" y="78" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#e5e7eb">Contributions, last 12 months</text>
-  <text x="442" y="78" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="end">5,276</text>
+  <text x="442" y="78" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="end">5,277</text>
   <text x="208" y="108" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#e5e7eb">Pull requests opened</text>
-  <text x="442" y="108" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="end">466</text>
+  <text x="442" y="108" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="end">38</text>
   <text x="208" y="138" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#e5e7eb">Pull requests merged</text>
-  <text x="442" y="138" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="end">447</text>
+  <text x="442" y="138" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="end">35</text>
   <text x="208" y="168" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#e5e7eb">Code reviews, last 12 months</text>
   <text x="442" y="168" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="end">10</text>
   <text x="208" y="198" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#e5e7eb">Issues opened</text>
