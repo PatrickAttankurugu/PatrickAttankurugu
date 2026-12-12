@@ -18,13 +18,12 @@ I build LLM systems, agents and RAG pipelines that run in production, with finte
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PatrickAttankurugu&show_icons=true&show=reviews,prs_merged,prs_merged_percentage&hide=stars&hide_border=true&bg_color=0a0b0d&title_color=5eead4&icon_color=10b981&text_color=e5e7eb&rank_icon=percentile&custom_title=Commits%2C%20PRs%2C%20reviews%20and%20issues"/>
-<img width="49%" src="https://streak-stats.demolab.com/?user=PatrickAttankurugu&hide_border=true&background=0a0b0d&ring=10b981&fire=5eead4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=5eead4&sideLabels=e5e7eb&dates=9ca3af&stroke=115e59"/>
+<img src="https://streak-stats.demolab.com/?user=PatrickAttankurugu&hide_border=true&background=0a0b0d&ring=10b981&fire=5eead4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=5eead4&sideLabels=e5e7eb&dates=9ca3af&stroke=115e59"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PatrickAttankurugu&show_icons=true&show=reviews,prs_merged,prs_merged_percentage&hide=stars&disable_animations=true&hide_border=true&bg_color=0a0b0d&title_color=5eead4&icon_color=10b981&text_color=e5e7eb&rank_icon=percentile&custom_title=Commits%2C%20PRs%2C%20reviews%20and%20issues"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickAttankurugu&langs_count=4&card_width=467&hide=css,html,dockerfile,jupyter%20notebook&disable_animations=true&hide_border=true&bg_color=0a0b0d&title_color=5eead4&text_color=e5e7eb"/>
 
 <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PatrickAttankurugu&theme=github_dark"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickAttankurugu&layout=compact&langs_count=6&hide=css,html,dockerfile,jupyter%20notebook&hide_border=true&bg_color=0a0b0d&title_color=5eead4&text_color=e5e7eb&card_width=400"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=PatrickAttankurugu&theme=github_dark&utcOffset=0"/>
 
 </div>
 
